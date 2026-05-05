@@ -1,0 +1,115 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Clash: Stone Paper Scissor</title>
+    <link rel="stylesheet" href="style.css?v=4" />
+  </head>
+  <body>
+    <div class="background-grid"></div>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <span class="eyebrow">Neon Clash</span>
+          <h1>Stone Paper Scissor</h1>
+          <p class="hero-copy">
+            Pick your move, watch the glowing duel, and win the neon round.
+          </p>
+          <div class="mode-pill">Best of 7 • First to 4 wins</div>
+        </div>
+        <button id="reset" class="ghost-button">Restart</button>
+      </header>
+
+      <section class="game-panel">
+        <article class="panel status-card">
+          <div class="panel-title">Battle status</div>
+          <p id="status" class="status-text">Ready for the first round.</p>
+          <div class="status-grid">
+            <div>
+              <span class="mini-label">You</span>
+              <strong id="status-player">—</strong>
+            </div>
+            <div>
+              <span class="mini-label">Computer</span>
+              <strong id="status-computer">—</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel picks-card">
+          <div class="pick-block">
+            <span class="pick-icon" id="player-icon">🧑</span>
+            <span class="pick-title">You</span>
+            <strong id="player-choice">Ready</strong>
+          </div>
+          <div class="vs-pill">VS</div>
+          <div class="pick-block">
+            <span class="pick-icon" id="computer-icon">🤖</span>
+            <span class="pick-title">Computer</span>
+            <strong id="computer-choice">Ready</strong>
+          </div>
+        </article>
+      </section>
+
+      <section class="action-panel">
+        <div class="choice-grid">
+          <button
+            class="choice-button stone"
+            data-choice="s"
+            aria-label="Stone"
+          >
+            <span class="choice-emoji">🪨</span>
+            <span>Stone</span>
+          </button>
+          <button
+            class="choice-button paper"
+            data-choice="p"
+            aria-label="Paper"
+          >
+            <span class="choice-emoji">📄</span>
+            <span>Paper</span>
+          </button>
+          <button
+            class="choice-button scissor"
+            data-choice="c"
+            aria-label="Scissor"
+          >
+            <span class="choice-emoji">✂️</span>
+            <span>Scissor</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="scoreboard">
+        <article class="score-card player-score">
+          <span class="score-label">You</span>
+          <strong id="user-score">0</strong>
+          <div class="progress-bar"><span id="user-progress"></span></div>
+        </article>
+        <article class="score-card tie-score">
+          <span class="score-label">Draws</span>
+          <strong id="ties">0</strong>
+        </article>
+        <article class="score-card cpu-score">
+          <span class="score-label">Computer</span>
+          <strong id="computer-score">0</strong>
+          <div class="progress-bar"><span id="computer-progress"></span></div>
+        </article>
+      </section>
+
+      <section id="result" class="result-banner">
+        Battle results appear here.
+      </section>
+
+      <section class="history-panel">
+        <div class="history-header">
+          <h2>Round Log</h2>
+          <span id="round-count">0 / 7</span>
+        </div>
+        <ul id="history" class="history-list"></ul>
+      </section>
+    </main>
+    <script src="script.js?v=4"></script>
+  </body>
+</html>
